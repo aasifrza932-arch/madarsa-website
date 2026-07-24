@@ -1,0 +1,6 @@
+{
+  "name": "Madarsa Razwiya Teghiya Ikramul Uloom",
+  "description": "Official portal for Madarsa Razwiya Teghiya Ikramul Uloom in Sector 8 Noida - Offering Quran Nazra, Hifz, Urdu, Islamic Education, Hostel Facilities & Quran Khwani services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
